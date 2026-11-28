@@ -1,0 +1,6 @@
+{
+  "name": "MgsStealth.Demo.PlayModeTests",
+  "references": ["Unity.InputSystem"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
